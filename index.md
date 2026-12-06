@@ -78,24 +78,6 @@ Or you might prefer a [video](/screencasts) introduction.
   <br>
 </section>
 
-# News
-
-<!--Also update news/index.md-->
-* 2024-08-14 — Forge **v0.4.0** and **v0.4.1** released
-  ([announcement](https://emacsair.me/2024/08/14/forge-0.4))
-* 2024-08-09 — Magit **v4.0.0** [released]({{site.relnotes}}/4.0.0.org)
-  ([announcement](https://emacsair.me/2024/08/09/magit-4.0))
-* 2023-11-28 — Transient **v0.5.0** released
-  ([announcement](https://emacsair.me/2023/11/28/transient-0.5))
-* 2023-05-10 — Transient **v0.4.0** released
-  ([announcement](https://emacsair.me/2023/05/10/transient-0.4))
-
-[More news](/news).  Not all releases are announced on my blog.
-More releases are listed on the release pages for
-[Magit](https://github.com/magit/magit/releases),
-[Transient](https://github.com/magit/transient/releases),
-[Forge](https://github.com/magit/forge/releases) and other packages.
-
 # Documentation
 
 - [Magit User Manual](https://docs.magit.vc/magit)
