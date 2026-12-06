@@ -19,7 +19,7 @@ expenses are in CHF.
 
 <hr>
 <br>
-*Some other donation options are [available](/donate).*
+*Some other donation options are [available](/donate/).*
 
 # Please support my work on Magit
 {% include make-better.md %}

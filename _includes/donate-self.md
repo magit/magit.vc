@@ -1,6 +1,6 @@
 <div id="donate">
   <div>
-    Keeping its users <a href= "/quotes">this excited</a> is
+    Keeping its users <a href= "/quotes/">this excited</a> is
     <a href="https://magit.vc/stats/magit/authors.html#cumulated_added_lines_of_code_per_author">
       a lot of work
     </a>.
@@ -21,7 +21,7 @@
            alt="Sponsor my work using Liberapay"
            src="https://magit.vc/assets/donate/liberapay-50px.png"></a>
     <br>
-    <a href="https://opencollective.com/magit/">
+    <a href="https://opencollective.com/magit">
       <img title="Sponsor my work using Opencollective"
            alt="Sponsor my work using Opencollective"
            src="https://magit.vc/assets/donate/opencollective-50px.png"></a>

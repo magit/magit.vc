@@ -63,8 +63,8 @@ The full list of posts is [here](https://emacsair.me/).
   When we decided to migrate to Git a few years ago, I decided to try
   Magit in Emacs as a front-end, and I’ve never looked back.
 
-Some users have also published [screencasts](/screencasts)
-and [wrote](/quotes) nice things I like to quote.
+Some users have also published [screencasts](/screencasts/)
+and [wrote](/quotes/) nice things I like to quote.
 
 # Discussions
 

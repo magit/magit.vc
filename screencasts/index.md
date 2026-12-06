@@ -74,8 +74,8 @@ https://www.youtube.com/watch?v=t8tEzJ1RnW0
 
 The [Magit Youtube channel](https://www.youtube.com/channel/UCexQgXXm2njaZOn2GEEtRCw) might have some additional video.
 
-You might also be interested in some [screenshots](https://emacsair.me/2017/09/01/magit-walk-through)
-and [blog posts](/blogs).
+You might also be interested in some [screenshots](https://emacsair.me/2017/09/01/magit-walk-through/)
+and [blog posts](/blogs/).
 
 {% include donate-main.md %}
 

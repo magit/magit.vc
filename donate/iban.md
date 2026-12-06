@@ -39,7 +39,7 @@ Kantonalbank**, and the clearing-number is **770**.
 *I can no longer accept payments to a USD bank account.  I used to use Wise
 to receive USD and EUR transfers, but their accounts are inherently unsafe,
 so I cannot do that anymore.  If I previously convinced to use this method,
-then I kindly ask you to use [another payment method](/donate) going forward.
+then I kindly ask you to use [another payment method](/donate/) going forward.
 Thanks!*
 
 <hr>

@@ -44,7 +44,7 @@ payment processor, then that is noted below.
 
 - [Github Sponsors](https://github.com/sponsors/tarsius/)
 - [Liberapay](https://liberapay.com/magit/)
-- [Opencollective](https://opencollective.com/magit/) They ask you to donate
+- [Opencollective](https://opencollective.com/magit) They ask you to donate
   to them as well, but you can decline.
 - [Patreon](https://www.patreon.com/tarsius/) They charge *very high fees*,
   including some hidden fees.  Please consider using another platform.

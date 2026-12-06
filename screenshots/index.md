@@ -10,7 +10,7 @@ and improves upon each and every Git command, it is complete enough to
 allow even experienced Git users to perform almost all of their daily
 version control tasks directly from within Emacs.  While many fine Git
 clients exist, only Magit and Git itself deserve to be called
-porcelains.  <a class="small" href="/about">(more)</a>
+porcelains.  <a class="small" href="/about/">(more)</a>
 
 # About this page
 
@@ -31,7 +31,7 @@ can also just scroll through and ignore the text.*
 # Other resources
 
 If you came here for *moving pictures*, then check out
-the [screencasts](/screencasts).
+the [screencasts](/screencasts/).
 
 Eventually you might also want to consult
 the [manual](/manual/magit#Top).  It is quite a useful resource if you

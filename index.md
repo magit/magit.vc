@@ -34,7 +34,7 @@ GUI and these holds for both Git beginners and experts alike.
 
 <details>
   <summary>
-  <a href="https://emacsair.me/2017/09/01/magit-walk-through">Visual Magit walk-through</a>
+  <a href="https://emacsair.me/2017/09/01/magit-walk-through/">Visual Magit walk-through</a>
   </summary>
 
   If you are completely new to Magit, then this article is a good
@@ -49,7 +49,7 @@ GUI and these holds for both Git beginners and experts alike.
 
 <details>
   <summary>
-  <a href="https://emacsair.me/2017/09/01/the-magical-git-interface">Magit, the magical Git interface</a>
+  <a href="https://emacsair.me/2017/09/01/the-magical-git-interface/">Magit, the magical Git interface</a>
   </summary>
 
   Magit differs significantly from other Git interfaces, and its
@@ -60,9 +60,9 @@ GUI and these holds for both Git beginners and experts alike.
   terms.
 </details>
 
-Or you might prefer a [video](/screencasts) introduction.
+Or you might prefer a [video](/screencasts/) introduction.
 
-<a href="/screenshots">
+<a href="/screenshots/">
   <img class="screenshot" src="/screenshots/status.png">
 </a>
 
@@ -80,20 +80,20 @@ Or you might prefer a [video](/screencasts) introduction.
 
 # Documentation
 
-- [Magit User Manual](https://docs.magit.vc/magit)
+- [Magit User Manual](https://docs.magit.vc/magit/)
   ([pdf](https://docs.magit.vc/magit/magit.pdf),
    [Reference Card](https://docs.magit.vc/magit-refcard.pdf))
-- [Forge User Manual](https://docs.magit.vc/forge)
+- [Forge User Manual](https://docs.magit.vc/forge/)
   ([pdf](https://docs.magit.vc/forge/forge.pdf))
-- [Ghub User and Developer Manual](https://docs.magit.vc/ghub)
+- [Ghub User and Developer Manual](https://docs.magit.vc/ghub/)
   ([pdf](https://docs.magit.vc/ghub/ghub.pdf))
-- [Magit-Section Developer Manual](https://docs.magit.vc/magit-section)
+- [Magit-Section Developer Manual](https://docs.magit.vc/magit-section/)
   ([pdf](https://docs.magit.vc/magit-section/magit-section.pdf))
-- [Transient User and Developer Manual](https://docs.magit.vc/transient)
+- [Transient User and Developer Manual](https://docs.magit.vc/transient/)
   ([pdf](https://docs.magit.vc/transient/transient.pdf))
-- [With-Editor User Manual](https://docs.magit.vc/with-editor)
+- [With-Editor User Manual](https://docs.magit.vc/with-editor/)
   ([pdf](https://docs.magit.vc/with-editor/with-editor.pdf))
-- [Snapshot Manuals](https://docs.magit.vc/devel)
+- [Snapshot Manuals](https://docs.magit.vc/devel/)
 - [FAQ][faq]
 - [Wiki][wiki]
 
@@ -108,10 +108,10 @@ Or you might prefer a [video](/screencasts) introduction.
   * [Emacs Stackexchange][stackexchange]
   * [Github discussions][discussions]
 * [Announcements on Mastodon][mastodon]
-* [Screenshots](https://emacsair.me/2017/09/01/magit-walk-through)
-* [Screencasts](/screencasts)
-* [User quotes](/quotes)
-* [Blog posts](/blogs)
+* [Screenshots](https://emacsair.me/2017/09/01/magit-walk-through/)
+* [Screencasts](/screencasts/)
+* [User quotes](/quotes/)
+* [Blog posts](/blogs/)
 
 # Support
 
