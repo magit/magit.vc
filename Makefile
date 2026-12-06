@@ -2,10 +2,12 @@
 
 DOMAIN = magit.vc
 
+JEKYLL      ?= jekyll
 RCLONE      ?= rclone
 RCLONE_ARGS ?= -v
 
-SERVE_ARGS = -P 4100
+PORT ?= 4100
+SERVE_ARGS = -P $(PORT)
 
 FONTS = Noto+Sans:400,400i,700,700i|Noto+Serif:400,400i,700,700i
 
@@ -15,6 +17,7 @@ help:
 	$(info make build            - Build using jekyll)
 	$(info make serve            - Run a local jekyll server)
 	$(info make publish-indices  - Publish indices to fastmail)
+	$(info make check-links      - Check links)
 	$(info make update-fonts     - Download updated fonts)
 	$jinfo make clean            - Remove build directory)
 	@true
@@ -22,10 +25,10 @@ help:
 ## Build #############################################################
 
 build:
-	@jekyll build
+	@$(JEKYLL) build
 
 serve:
-	@jekyll serve $(SERVE_ARGS)
+	@$(JEKYLL) serve $(SERVE_ARGS)
 
 ## Publish ###########################################################
 
@@ -56,6 +59,9 @@ publish-indices: build
 # 	@$(RCLONE) sync $(RCLONE_ARGS) _site $(APEX_TARGET)
 
 ## Miscellaneous #####################################################
+
+check-links:
+	@guix shell linkchecker -- linkchecker http://localhost:$(PORT) --check-extern
 
 update-fonts:
 	@mkdir -p assets/fonts
