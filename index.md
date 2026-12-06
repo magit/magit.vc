@@ -165,13 +165,13 @@ including the backers of the 2017 crowdfunding campaign.
 [Git]:     https://git-scm.com
 
 [jonas]:   https://emacsair.me
-[kyle]:    https://github.com/kyleam
+[kyle]:    https://kyleam.com
 [marius]:  https://github.com/mvollmer
-[nicolas]: http://dudebout.com
+[nicolas]: https://github.com/dudebout
 [noam]:    https://github.com/npostavs
-[peter]:   https://github.com/pjweisberg
+[peter]:   https://github.com/peweisberg-fadv
 [phil]:    https://github.com/philjackson
 [remi]:    https://github.com/vanicat
-[yann]:    http://www.hodique.info
+[yann]:    https://yann.hodique.info
 
 [porcelain]: https://stackoverflow.com/questions/6976473

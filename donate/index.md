@@ -46,5 +46,5 @@ payment processor, then that is noted below.
 - [Liberapay](https://liberapay.com/magit/)
 - [Opencollective](https://opencollective.com/magit) They ask you to donate
   to them as well, but you can decline.
-- [Patreon](https://www.patreon.com/tarsius/) They charge *very high fees*,
+- [Patreon](https://www.patreon.com/cw/tarsius) They charge *very high fees*,
   including some hidden fees.  Please consider using another platform.

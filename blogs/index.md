@@ -9,7 +9,7 @@ The full list of posts is [here](https://emacsair.me/).
 
 # Posts by users
 
-* [Magit, the one and only](https://manueluberti.eu/2017/11/09/magit.html)
+* [Magit, the one and only](https://manueluberti.eu/posts/2017-11-09-magit/)
 
   Nowadays it is basically impossible to land in a group of Emacs
   enthusiasts without someone talking rapturously about the wonders of
@@ -46,7 +46,7 @@ The full list of posts is [here](https://emacsair.me/).
 
 * [What is new in Magit 2.x](https://www.masteringemacs.org/article/what-new-in-magit-2x) by Mickey Petersen — 2016
 
-* [Why I Don't Hate Git: Hidden Consistency](http://blog.danielgempesaw.com/post/122193964104/why-i-dont-hate-git-hidden-consistency-armin?utm_source=tuicool) by Daniel Gempesaw — 2015.6
+* [Why I Don't Hate Git: Hidden Consistency](https://web.archive.org/web/20170106134913/http://blog.danielgempesaw.com/post/122193964104/why-i-dont-hate-git-hidden-consistency-armin) by Daniel Gempesaw — 2015.6
 
   I don’t hate git solely because of magit. Although it is an Emacs
   package, I strongly recommend it even to non-Emacs users just

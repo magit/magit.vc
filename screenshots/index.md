@@ -33,10 +33,10 @@ can also just scroll through and ignore the text.*
 If you came here for *moving pictures*, then check out
 the [screencasts](/screencasts/).
 
-Eventually you might also want to consult
-the [manual](/manual/magit#Top).  It is quite a useful resource if you
-are sufficiently proficient in both Git and Emacs. If that's not the
-case yet, then stay here for now.
+Eventually you might also want to consult the
+[manual](https://docs.magit.vc/magit/#Top).  It is quite a useful resource if
+you are sufficiently proficient in both Git and Emacs. If that's not the case
+yet, then stay here for now.
 
 And if any of these resources whet your appetite but you are not an
 Emacs user and are not sure how much Emacs you have to know to be able
@@ -123,7 +123,7 @@ Or you might want to see a little more than that, e.g.:
 *If you use Magit to perform some action such as staging a change, then
 the status buffer is automatically updated. This can also be triggered
 on file save by using*
-[`magit-after-save-refresh-status`](/manual/magit/Automatic-Refreshing-of-Magit-Buffers.html).
+[`magit-after-save-refresh-status`](https://docs.magit.vc/magit/Automatic-Refreshing-of-Magit-Buffers.html).
 
 And if you change something outside of Emacs, then you can press
 <i>g</i> to refresh the status buffer or <i>G</i> to refresh all Magit
@@ -390,14 +390,14 @@ unstaging, but also when "otherwise applying changes".
 With Magit you can also discard, reverse, or apply, the file, files,
 hunk, hunks, or region at point using the exact same interface as
 described above.  For more information about these apply variants
-[consult](/manual/magit/Applying.html) the manual.
+[consult](https://docs.magit.vc/magit/Applying.html) the manual.
 
 # Arguments missing from popups
 
 If you noticed that the diff popup lacked your favorite argument, then
-fear not.  It is trivial to add arguments to an existing popup, as
-[describe](/manual/magit-popup/Customizing-Existing-Popups.html) in
-the manual.
+fear not.  It is easy to add arguments to an existing popup, as
+described in the manual.  (*Edit: Magit-Popup has been replaced with
+Transient, see [Modifying Existing Transients](https://docs.magit.vc/transient/Modifying-Existing-Transients.html).
 
 Some arguments are missing because they are not actually required.
 `--cached` falls into that category; it's not needed because to show
@@ -575,7 +575,7 @@ variant.  A branch's "push-remote" is somewhat similar to the
 is actually a Git feature but not many Git users know about it because
 it is hardly documented.  To learn more about the "push-remote" and
 how it is different from the "upstream",
-see [this](/manual/magit/The-Two-Remotes.html)
+see [this](https://docs.magit.vc/magit/The-Two-Remotes.html)
 
 # Branching
 
