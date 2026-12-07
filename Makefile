@@ -19,7 +19,7 @@ help:
 	$(info make publish-indices  - Publish indices to fastmail)
 	$(info make check-links      - Check links)
 	$(info make update-fonts     - Download updated fonts)
-	$jinfo make clean            - Remove build directory)
+	$(info make clean            - Remove build directory)
 	@true
 
 ## Build
