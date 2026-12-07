@@ -1,4 +1,4 @@
-## Configuration #####################################################
+## Configuration
 
 DOMAIN = magit.vc
 
@@ -11,7 +11,7 @@ SERVE_ARGS = -P $(PORT)
 
 FONTS = Noto+Sans:400,400i,700,700i|Noto+Serif:400,400i,700,700i
 
-## Usage #############################################################
+## Usage
 
 help:
 	$(info make build            - Build using jekyll)
@@ -22,7 +22,7 @@ help:
 	$jinfo make clean            - Remove build directory)
 	@true
 
-## Build #############################################################
+## Build
 
 build:
 	@$(JEKYLL) build
@@ -30,7 +30,7 @@ build:
 serve:
 	@$(JEKYLL) serve $(SERVE_ARGS)
 
-## Publish ###########################################################
+## Publish
 
 DOCS_DOMAIN = docs.$(DOMAIN)
 STAT_DOMAIN = stats.$(DOMAIN)
@@ -58,7 +58,7 @@ publish-indices: build
 # 	else echo "ERROR: Only main can be published"; exit 1; fi
 # 	@$(RCLONE) sync $(RCLONE_ARGS) _site $(APEX_TARGET)
 
-## Miscellaneous #####################################################
+## Miscellaneous
 
 check-links:
 	@guix shell linkchecker -- linkchecker http://localhost:$(PORT) --check-extern
