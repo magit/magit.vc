@@ -1,25 +1,25 @@
 ## Configuration
 
-DOMAIN = magit.vc
+DOMAIN       = magit.vc
 
 JEKYLL      ?= jekyll
+PORT        ?= 4100
+SERVE_ARGS  ?= -P $(PORT)
+
 RCLONE      ?= rclone
 RCLONE_ARGS ?= -v
-
-PORT ?= 4100
-SERVE_ARGS = -P $(PORT)
 
 FONTS = Noto+Sans:400,400i,700,700i|Noto+Serif:400,400i,700,700i
 
 ## Usage
 
 help:
-	$(info make build            - Build using jekyll)
-	$(info make serve            - Run a local jekyll server)
-	$(info make publish-indices  - Publish indices to fastmail)
-	$(info make check-links      - Check links)
-	$(info make update-fonts     - Download updated fonts)
-	$(info make clean            - Remove build directory)
+	$(info make build            -- Build using jekyll)
+	$(info make serve            -- Run local jekyll server)
+	$(info make publish-indices  -- Publish indices to fastmail)
+	$(info make check-links      -- Check links)
+	$(info make update-fonts     -- Download updated fonts)
+	$(info make clean            -- Remove build directory)
 	@true
 
 ## Build
